@@ -1,0 +1,13 @@
+# Model ağırlıkları GitHub'a değil, Google Drive'a kaydedilir
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+
+# Python / Jupyter artıkları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Hugging Face önbelleği
+.cache/
