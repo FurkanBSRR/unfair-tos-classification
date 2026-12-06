@@ -1,0 +1,5 @@
+model,bölüm,Macro-F1,Micro-F1,Macro-F1 (8 kat.),Micro-F1 (8 kat.)
+Legal-BERT,validation,0.784,0.95,0.76,0.749
+Legal-BERT,test,0.814,0.956,0.793,0.784
+RoBERTa,validation,0.732,0.94,0.702,0.701
+RoBERTa,test,0.799,0.953,0.776,0.757

@@ -1,0 +1,10 @@
+kategori,destek,Legal-BERT,RoBERTa,fark (LB - RB)
+Sorumluluğun sınırlandırılması,38,0.718,0.706,0.012
+Tek taraflı fesih,38,0.805,0.697,0.108
+Tek taraflı değişiklik,38,0.761,0.754,0.007
+İçerik kaldırma,13,0.649,0.688,-0.039
+Kullanımla sözleşme kabulü,23,0.818,0.773,0.045
+Uygulanacak hukuk,13,0.96,0.96,0.0
+Yetkili mahkeme,16,0.97,0.968,0.002
+Tahkim,7,0.667,0.667,0.0
+Adil (etiketsiz),1435,0.98,0.978,0.002

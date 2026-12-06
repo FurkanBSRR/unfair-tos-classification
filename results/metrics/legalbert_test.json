@@ -1,0 +1,72 @@
+{
+  "macro_f1": 0.8140322598198385,
+  "micro_f1": 0.9562538508934073,
+  "macro_f1_8": 0.7933230312756249,
+  "micro_f1_8": 0.7835051546391752,
+  "per_class": [
+    {
+      "kategori": "Sorumluluğun sınırlandırılması",
+      "precision": 0.7,
+      "recall": 0.7368421052631579,
+      "f1": 0.717948717948718,
+      "destek": 38
+    },
+    {
+      "kategori": "Tek taraflı fesih",
+      "precision": 0.75,
+      "recall": 0.868421052631579,
+      "f1": 0.8048780487804879,
+      "destek": 38
+    },
+    {
+      "kategori": "Tek taraflı değişiklik",
+      "precision": 0.8181818181818182,
+      "recall": 0.7105263157894737,
+      "f1": 0.7605633802816901,
+      "destek": 38
+    },
+    {
+      "kategori": "İçerik kaldırma",
+      "precision": 0.5,
+      "recall": 0.9230769230769231,
+      "f1": 0.6486486486486487,
+      "destek": 13
+    },
+    {
+      "kategori": "Kullanımla sözleşme kabulü",
+      "precision": 0.8571428571428571,
+      "recall": 0.782608695652174,
+      "f1": 0.8181818181818182,
+      "destek": 23
+    },
+    {
+      "kategori": "Uygulanacak hukuk",
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "destek": 13
+    },
+    {
+      "kategori": "Yetkili mahkeme",
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1": 0.9696969696969697,
+      "destek": 16
+    },
+    {
+      "kategori": "Tahkim",
+      "precision": 0.5454545454545454,
+      "recall": 0.8571428571428571,
+      "f1": 0.6666666666666666,
+      "destek": 7
+    },
+    {
+      "kategori": "Adil (etiketsiz)",
+      "precision": 0.9838369641602249,
+      "recall": 0.975609756097561,
+      "f1": 0.979706088173548,
+      "destek": 1435
+    }
+  ],
+  "n_samples": 1607
+}
