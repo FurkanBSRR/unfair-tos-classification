@@ -1,19 +1,19 @@
-# Colab'da torch, numpy, pandas, matplotlib ve scikit-learn zaten kurulu gelir.
-# Sürümleri burada sabitlemiyoruz; 01 defterinin son hücresi Colab'daki gerçek
-# sürümleri yazdırır, onları buraya "==" ile işleyip depoyu donduracağız.
+# Colab'da doğrulanmış sürümler (6 Aralık 2026, 01_veri_analizi.ipynb Hücre 9).
+# torch sabitlenmedi: Colab, seçilen çalışma zamanına (CPU / T4 GPU) uygun
+# torch sürümünü kendisi kurar. Doğrulanan sürüm: torch 2.14.1
 
 # Veri ve modeller
-datasets>=2.18
-transformers>=4.40
-accelerate>=0.30
+transformers==5.24.0
+datasets==4.8.5
+accelerate
 torch
 
 # Analiz ve ölçüm
-numpy
-pandas
-scikit-learn
-matplotlib
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
 
-# Canlı demo (Aşama 4)
-gradio>=4.0
+# Canlı demo (Aşama 4) – sürüm, demo kurulunca sabitlenecek
+gradio
 langdetect
