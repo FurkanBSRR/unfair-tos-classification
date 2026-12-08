@@ -1,0 +1,50 @@
+[
+  {
+    "model":"Legal-BERT",
+    "Macro-F1 (eşik 0,5)":0.8140322598,
+    "Macro-F1 (ayarlı eşik)":0.8031816591,
+    "eşikler":{
+      "Sorumluluğun sınırlandırılması":0.75,
+      "Tek taraflı fesih":0.8,
+      "Tek taraflı değişiklik":0.9,
+      "İçerik kaldırma":0.45,
+      "Kullanımla sözleşme kabulü":0.9,
+      "Uygulanacak hukuk":0.45,
+      "Yetkili mahkeme":0.55,
+      "Tahkim":0.4
+    },
+    "fark":-0.0108506008
+  },
+  {
+    "model":"RoBERTa",
+    "Macro-F1 (eşik 0,5)":0.7987963933,
+    "Macro-F1 (ayarlı eşik)":0.8153994507,
+    "eşikler":{
+      "Sorumluluğun sınırlandırılması":0.8,
+      "Tek taraflı fesih":0.3,
+      "Tek taraflı değişiklik":0.85,
+      "İçerik kaldırma":0.6,
+      "Kullanımla sözleşme kabulü":0.9,
+      "Uygulanacak hukuk":0.4,
+      "Yetkili mahkeme":0.25,
+      "Tahkim":0.9
+    },
+    "fark":0.0166030574
+  },
+  {
+    "model":"BiLSTM",
+    "Macro-F1 (eşik 0,5)":0.7316389721,
+    "Macro-F1 (ayarlı eşik)":0.7321523195,
+    "eşikler":{
+      "Sorumluluğun sınırlandırılması":0.3,
+      "Tek taraflı fesih":0.5,
+      "Tek taraflı değişiklik":0.85,
+      "İçerik kaldırma":0.8,
+      "Kullanımla sözleşme kabulü":0.55,
+      "Uygulanacak hukuk":0.55,
+      "Yetkili mahkeme":0.3,
+      "Tahkim":0.35
+    },
+    "fark":0.0005133473
+  }
+]

@@ -1,0 +1,25 @@
+model,kategori,doğru pozitif,yanlış alarm (FP),kaçırılan (FN)
+Legal-BERT,Sorumluluğun sınırlandırılması,28,12,10
+Legal-BERT,Tek taraflı fesih,33,11,5
+Legal-BERT,Tek taraflı değişiklik,27,6,11
+Legal-BERT,İçerik kaldırma,12,12,1
+Legal-BERT,Kullanımla sözleşme kabulü,18,3,5
+Legal-BERT,Uygulanacak hukuk,12,0,1
+Legal-BERT,Yetkili mahkeme,16,1,0
+Legal-BERT,Tahkim,6,5,1
+RoBERTa,Sorumluluğun sınırlandırılması,30,17,8
+RoBERTa,Tek taraflı fesih,23,5,15
+RoBERTa,Tek taraflı değişiklik,26,5,12
+RoBERTa,İçerik kaldırma,11,8,2
+RoBERTa,Kullanımla sözleşme kabulü,17,4,6
+RoBERTa,Uygulanacak hukuk,12,0,1
+RoBERTa,Yetkili mahkeme,15,0,1
+RoBERTa,Tahkim,6,5,1
+BiLSTM,Sorumluluğun sınırlandırılması,23,10,15
+BiLSTM,Tek taraflı fesih,23,7,15
+BiLSTM,Tek taraflı değişiklik,23,8,15
+BiLSTM,İçerik kaldırma,8,5,5
+BiLSTM,Kullanımla sözleşme kabulü,17,8,6
+BiLSTM,Uygulanacak hukuk,12,3,1
+BiLSTM,Yetkili mahkeme,9,1,7
+BiLSTM,Tahkim,6,3,1

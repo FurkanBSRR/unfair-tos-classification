@@ -1,0 +1,153 @@
+cümle,gerçek,tahmin,hata türü,güven,RoBERTa doğru mu?
+"to the extent allowed under law , linkedin and its affiliates ( and those that linkedin works with to provide the services ) ( a ) disclaim all implied warranties and representations ( e.g. warranties of merchantability , fitness for a particular purpose , accuracy of data , and noninfringement ) ; ( b ) do not guarantee that the services will function without interruption or errors , and ( c ) provide the service ( including content and information ) on an `` as is '' and `` as available '' basis . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.999,False
+"if we make a significant change , we 'll notify you and , where required , seek your consent . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.999,False
+"you agree to comply with all of the above when accessing or using our services . 
+",Kullanımla sözleşme kabulü,Adil,kaçırma,0.999,False
+"you agree that regardless of any statute or law to the contrary or the applicable dispute resolution process , any claim or cause of action you may have arising out of or related to use of the service or otherwise under these must be filed within one ( 1 ) year after such claim or cause of action arose or you hereby agree to be forever barred from bringing such claim . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.999,False
+"you may terminate your duolingo account at any time by following the instructions available through the service . 
+",Tek taraflı fesih,Adil,kaçırma,0.999,False
+"we will try to notify you of material revisions , for example via a service notification or an email to the email associated with your account . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.999,False
+"the changes will not be retroactive , and the most current version of the terms , which will always be at twitter.com/tos , will govern our relationship with you . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.999,False
+"linkedin reserves the right to limit your use of the services , including the number of your connections and your ability to contact other members . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.999,False
+"we have the right to limit how you connect and interact on our services . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.999,False
+"we can each end this contract anytime we want . 
+",Tek taraflı fesih,Adil,kaçırma,0.999,False
+"we encourage you to give the privacy policy a careful look because , by using our services , you agree that your information may be collected and processed by snap group limited in the uk and snap inc. in the u.s. , as well as their affiliates , and transferred outside of the country in which you reside , including to countries that may not have the same data-protection laws as your country . 
+",Kullanımla sözleşme kabulü,Adil,kaçırma,0.999,False
+"any revisions to these terms and conditions will become effective the earlier of ( i ) the end of such 7-day period or ( ii ) the first time you access or use the service after such changes . 
+",Kullanımla sözleşme kabulü,Adil,kaçırma,0.998,False
+"we can not always prevent this misuse of our services , and you agree that we are not responsible for any such misuse . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.998,False
+"you agree that we are not responsible for others ' ( including other members ' ) content or information . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.997,False
+"any material downloaded or otherwise obtained through the use of the service is done at your own discretion and risk and you are solely responsible for any damage to your computer or other device or loss of data resulting from the download or use of any such material . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.997,True
+"we may take any of these actions at any time , and when we do , we will try to notify you beforehand , but this wo n't always be possible . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.996,False
+"uber 's services may be used by you to request and schedule transportation , goods or logistics services with third party providers , but you agree that uber has no responsibility or liability to you related to any transportation , goods or logistics services provided to you by third party providers other than as expressly set forth in these terms . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.996,False
+"although snap group limited reserves the right to review all content that appears on the services and to remove any content that violates these terms , we do not necessarily review all of it . 
+",Adil,İçerik kaldırma,yanlış alarm,0.995,False
+"we reserve the right to modify or terminate free trials at any time , without notice and in our sole discretion . 
+",Tek taraflı fesih,"Tek taraflı fesih, Tek taraflı değişiklik",yanlış alarm,0.995,False
+"except to the limited extent it may be required by applicable law , linkedin is not responsible for these other sites and apps -- use these at your own risk . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.994,False
+"you acknowledge and agree that academia.edu is not responsible or liable for : ( i ) the availability or accuracy of such websites or resources ; or ( ii ) the content , products , or services on or available from such websites or resources . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.994,False
+"reasons for evernote suspending or closing your account may include , without limitation : ( i ) breach or violation of these terms ( including the user guidelines ) or any separate agreement , ( ii ) an extended period of inactivity ( determined in evernote 's sole discretion ) , ( iii ) your nonpayment of any fees or other sums due evernote or any other party related to your use of the service , ( iv ) the discontinuance or material modification of the service ( or any part thereof ) or ( v ) unexpected technical or security issues or problems or extensive unsupported use . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.994,False
+"ebay takes no responsibility and assumes no liability for any content provided by you or any third party . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.993,False
+"we can terminate your account or place your account on hold in order to protect you , netflix or our partners from identity theft or other fraudulent activity . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.991,True
+"notwithstanding the above , you agree that duolingo shall still be allowed to apply for and obtain injunctive remedies ( or an equivalent type of urgent legal relief ) in any jurisdiction . 
+",Adil,Yetkili mahkeme,yanlış alarm,0.991,True
+"it also contains an agreement to arbitrate , which will , with limited exception , require you to submit claims you have against us or our agents to binding and final arbitration , unless you opt out of the agreement to arbitrate ( see legal disputes , section b ( `` agreement to arbitrate '' ) ) . 
+",Adil,Tahkim,yanlış alarm,0.99,False
+"we will not have any liability to you ( or anyone you share your basic subscriber information with ) as a result of your or their actions under those circumstances . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.99,False
+"• content that violates any of ebay 's policies may be deleted at ebay 's discretion . 
+",Adil,İçerik kaldırma,yanlış alarm,0.99,True
+"we also retain the right to create limits on use and storage at our sole discretion at any time . 
+",Tek taraflı değişiklik,Tek taraflı fesih,karışık,0.989,False
+"we also retain the right to create limits on use and storage at our sole discretion at any time . 
+",Tek taraflı değişiklik,Tek taraflı fesih,karışık,0.989,False
+"if you are using the services on behalf of a business ( rather than for your personal use ) , you and snap group limited agree that to the extent permitted by law , all claims and disputes between us arising out of or relating to these terms or the use of the services will be finally settled under the lcia arbitration rules , which are incorporated by reference into this clause . 
+",Adil,Tahkim,yanlış alarm,0.989,False
+"you understand that we may modify or adapt your content as it is distributed , syndicated , published , or broadcast by us and our partners and/or make changes to your content in order to adapt the content to different media . 
+",Adil,Tek taraflı değişiklik,yanlış alarm,0.988,False
+"if such dispute has not been settled within sixty ( 60 ) days after a request for mediation has been submitted under such icc mediation rules , such dispute can be referred to and shall be exclusively and finally resolved by arbitration under the rules of arbitration of the international chamber of commerce ( `` icc arbitration rules '' ) . 
+",Adil,Tahkim,yanlış alarm,0.988,False
+"your failure to maintain accurate , complete , and up-to-date account information , including having an invalid or expired payment method on file , may result in your inability to access and use the services or uber 's termination of these terms with you . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.987,True
+"we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . 
+","Sorumluluğun sınırlandırılması, İçerik kaldırma","Tek taraflı fesih, İçerik kaldırma",karışık,0.987,False
+"we may also remove or refuse to distribute any content on the services , suspend or terminate users , and reclaim usernames without liability to you . 
+","Sorumluluğun sınırlandırılması, İçerik kaldırma","Tek taraflı fesih, İçerik kaldırma",karışık,0.987,False
+"finally , you understand and agree that evernote , in performing the required technical steps to provide the service to our users , may make such changes to your content as are necessary to conform and adapt that content to the technical requirements of connecting networks , devices , services or media . 
+",Adil,Tek taraflı değişiklik,yanlış alarm,0.985,False
+"you understand that through your use of the services you consent to the collection and use ( as set forth in the privacy policy ) of this information , including the transfer of this information to the united states , ireland , and/or other countries for storage , processing and use by twitter and its affiliates . 
+",Kullanımla sözleşme kabulü,Adil,kaçırma,0.985,True
+"duolingo may manage , regulate , control , modify , or eliminate virtual items at any time , with or without notice . 
+",Tek taraflı fesih,"Tek taraflı değişiklik, İçerik kaldırma",karışık,0.984,False
+"unless you are subject to the arbitration agreement set out below , and subject to any applicable laws , if a claim arises between you and evernote where the total value of such claim is less than us$ 10,000 , the party initiating the claim may elect to have the dispute resolved pursuant to a binding arbitration process that does not require attendance in person . 
+",Adil,Tahkim,yanlış alarm,0.981,False
+"accordingly , only those liability and other limitations which are lawful in your jurisdiction ( if any ) will apply to you and our liability is limited to the maximum extent permitted by law . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.981,False
+"to the extent permitted by the applicable law , payments are non-refundable and we do not provide refunds or credits for any partial-month membership periods or unwatched netflix content . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.979,True
+"neither snap group limited nor snap inc. is responsible or liable for a third party 's terms or actions taken under the third party 's terms . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.978,False
+"the content that may be available to watch will vary by geographic location and will change from time to time . 
+",Adil,Tek taraflı değişiklik,yanlış alarm,0.978,True
+"we reserve the right to revoke the free trial and put your account on hold in the event that we determine that you are not eligible . 
+",Tek taraflı fesih,Adil,kaçırma,0.977,False
+"linkedin reserves the right to restrict , suspend , or terminate your account if linkedin believes that you may be in breach of this contract or law or are misusing the services ( e.g. violating any do and do n'ts ) . 
+","Tek taraflı fesih, Tek taraflı değişiklik",Tek taraflı fesih,kaçırma,0.977,False
+"by using the services , you agree that : 
+",Adil,Kullanımla sözleşme kabulü,yanlış alarm,0.975,True
+"that means we may add or remove features , products , or functionalities , and we may also suspend or stop the services altogether . 
+","Tek taraflı fesih, Tek taraflı değişiklik","Tek taraflı fesih, Tek taraflı değişiklik, İçerik kaldırma",yanlış alarm,0.971,False
+"so we can not -- and do not -- take responsibility for any content that others provide through the services . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.967,False
+"if you are using the service as part of an evernote business account , your use of the service is governed by these terms , except to the extent the separate agreement governing the evernote business account provides conflicting terms . 
+",Adil,Kullanımla sözleşme kabulü,yanlış alarm,0.967,True
+"by using the services , you agree that , in addition to exercising common sense : 
+",Adil,Kullanımla sözleşme kabulü,yanlış alarm,0.966,True
+"your content in memories might become unavailable for any number of reasons , including things like an operational glitch or a decision on our end to terminate your account . 
+","Tek taraflı fesih, İçerik kaldırma",Tek taraflı fesih,kaçırma,0.966,False
+"we retain the right , in our sole discretion , to implement new elements as part of and/or ancillary to the service , including changes that may affect the previous mode of operation of the service or evernote software . 
+",Tek taraflı değişiklik,Adil,kaçırma,0.962,True
+"academia.edu reserves the right , at any time and without prior notice , to remove or disable access to any collective content , including , but not limited to , collective content that academia.edu , at its sole discretion , considers to be in violation of these terms or otherwise harmful to the site or services . 
+","Tek taraflı fesih, İçerik kaldırma",İçerik kaldırma,kaçırma,0.96,False
+"if we believe , in our sole discretion , that any member of academia.edu or academia premium or other academia.edu paid services is in breach of our terms , or act outside of the letter or spirit of our terms , we reserve the right to add limitations to your access to www.academia.edu , up to and including terminating all access to www.academia.edu . 
+","Tek taraflı fesih, Tek taraflı değişiklik","Tek taraflı fesih, İçerik kaldırma",karışık,0.956,False
+"failure to pay these fees will result in the termination of your paid services . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.949,True
+"if we believe you are violating the policy on offers to buy or sell outside of ebay , you may be subject to a range of actions , including limits on your buying and selling privileges , restrictions on listings and account features , suspension of your account , application of fees , and recovery of expenses for policy monitoring and enforcement . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.948,False
+"the amount of any refund will depend on the nature of the test issue and will not exceed the total amount actually paid by the user for the affected test . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.944,True
+"by using any amazon service , you agree that the federal arbitration act , applicable federal law , and the laws of the state of washington , without regard to principles of conflict of laws , will govern these conditions of use and any dispute of any sort that might arise between you and amazon . 
+","Kullanımla sözleşme kabulü, Uygulanacak hukuk",Uygulanacak hukuk,kaçırma,0.939,False
+"you also agree that evernote has the right to elect not to accept , post , store , display , publish or transmit any content in our sole discretion . 
+",Adil,İçerik kaldırma,yanlış alarm,0.935,True
+"if a payment is not successfully settled , due to expiration , insufficient funds , or otherwise , and you do not change your payment method or cancel your account , we may suspend your access to the service until we have obtained a valid payment method . 
+",Adil,Tek taraflı fesih,yanlış alarm,0.934,False
+"any dispute , conflict , claim or controversy arising out of or broadly in connection with or relating to the services or these terms , including those relating to its validity , its construction or its enforceability ( any `` dispute '' ) shall be first mandatorily submitted to mediation proceedings under the international chamber of commerce mediation rules ( `` icc mediation rules '' ) . 
+",Tahkim,Adil,kaçırma,0.928,False
+"we also reserve the right to establish limits to the nature or size of storage available to you , the number of transmissions , the ability to send or receive email messages , the nature or size of any index or library information , the nature of , or your continued ability to access or distribute , your content and other data , and impose other limitations at any time , with or without notice . 
+",Tek taraflı değişiklik,"Tek taraflı fesih, Tek taraflı değişiklik, İçerik kaldırma",yanlış alarm,0.927,False
+"the types and extent of advertising by duolingo on the service are subject to change . 
+",Adil,Tek taraflı değişiklik,yanlış alarm,0.905,True
+"this limitation of liability is part of the basis of the bargain between you and linkedin and shall apply to all claims of liability ( e.g. warranty , tort , negligence , contract , law ) and even if linkedin or its affiliates has been told of the possibility of any such damage , and even if these remedies fail their essential purpose . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.873,True
+"some advertising or other messaging content we provide will be based upon information provided by third parties , and we shall not be responsible or liable for any loss or damage of any sort incurred by you as a result of any advertisements or other messages . 
+",Sorumluluğun sınırlandırılması,Adil,kaçırma,0.862,True
+"we do not endorse or assume any responsibility for any such third-party sites , information , materials , products , or services . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.78,True
+"in the unlikely event we end up in a legal dispute , we agree to resolve it in california courts ( using california law ) or dublin , ireland courts ( using irish law ) . 
+","Uygulanacak hukuk, Yetkili mahkeme",Yetkili mahkeme,kaçırma,0.772,False
+"failure to meet these standards may result in ebay charging you additional fees , and/or limiting , restricting , suspending , or downgrading your seller account . 
+",Tek taraflı fesih,"Tek taraflı fesih, İçerik kaldırma",yanlış alarm,0.772,False
+"you and ebay agree that any claim or dispute at law or equity that has arisen , or may arise , between you and ebay ( including any claim or dispute between you and a third-party agent of ebay ) that relates in any way to or arises out of this or previous versions of the ebay user agreement , your use of or access to the services , the actions of ebay or its agents , or any products or services sold or purchased through the services , will be resolved in accordance with the provisions set forth in this legal disputes section . 
+",Adil,Tahkim,yanlış alarm,0.724,True
+"for example , we may deactivate your account due to prolonged inactivity , and we may reclaim your username at any time for any reason . 
+",Tek taraflı fesih,"Tek taraflı fesih, İçerik kaldırma",yanlış alarm,0.708,False
+"you agree that promo codes : ( i ) must be used for the intended audience and purpose , and in a lawful manner ; ( ii ) may not be duplicated , sold or transferred in any manner , or made available to the general public ( whether posted to a public form or otherwise ) , unless expressly permitted by uber ; ( iii ) may be disabled by uber at any time for any reason without liability to uber ; ( iv ) may only be used pursuant to the specific terms that uber establishes for such promo code ; ( v ) are not valid for cash ; and ( vi ) may expire prior to your use . 
+",Adil,İçerik kaldırma,yanlış alarm,0.696,True
+"the permission to use catalog content is subject to modification or revocation at any time at ebay 's sole discretion . 
+","Tek taraflı fesih, Tek taraflı değişiklik","Tek taraflı fesih, Tek taraflı değişiklik, İçerik kaldırma",yanlış alarm,0.693,True
+"evernote also has no responsibility for the availability of the internet and other telecommunication services necessary to access the service . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.642,True
+"academia.edu reserves the right to revoke your access to and use of the site , services and collective content at any time , with or without cause . 
+",Tek taraflı fesih,"Tek taraflı fesih, İçerik kaldırma",yanlış alarm,0.546,False
+"this means , among other things , that you will not be entitled to any compensation from snap group limited , snap inc. , or our affiliates and business partners if your name , likeness , or voice is conveyed through live , local , or other crowd-sourced services , either on the snapchat application or on one of our business partner 's platforms . 
+",Adil,Sorumluluğun sınırlandırılması,yanlış alarm,0.505,True

@@ -1,0 +1,4 @@
+,Macro-F1 (test),%95 GA alt,%95 GA üst
+Legal-BERT,0.814,0.762,0.852
+RoBERTa,0.799,0.744,0.842
+BiLSTM,0.732,0.666,0.783
